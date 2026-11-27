@@ -4,7 +4,7 @@
    ========================================================== */
 const mongoose = require("mongoose");
 
-const TIPOS = ["Página web", "Animación 3D", "Publicidad", "Otro"];
+const TIPOS = ["Edición de video", "Motion graphics", "Publicidad", "Página web", "Animación 3D", "Otro"];
 
 const contactoSchema = new mongoose.Schema(
   {

@@ -182,6 +182,18 @@ const PROJECTS = [
     vertical: true
   },
   {
+    id: "documental-escobar", folder: "edicion", section: "Videos y comerciales", badge: "Documental", tag: "Documental · Motion graphics",
+    title: "Pablo Escobar: caso cerrado",
+    short: "Documental vertical de 83 s con recortes, mapas y contadores animados.",
+    desc: "Video vertical de poco más de un minuto y medio sobre Pablo Escobar, en blanco y negro con recortes de personajes, fotos de archivo, titulares de periódico y contadores animados, como el de los días de prófugo. Mismo estilo de documental que el de King Von.",
+    tools: ["Edición de video", "Motion graphics", "Diseño de títulos", "Formato 9:16"],
+    points: ["Montaje en blanco y negro con recortes de personajes", "Fotos de archivo, mapas y titulares de periódico", "Contadores y textos animados con fechas clave", "Ritmo de edición sincronizado con la música", "Formato vertical para redes sociales"],
+    img: "img/ediciones/escobar.jpg",
+    video: "video/ediciones/escobar.mp4",
+    preview: "video/ediciones/escobar-preview.mp4",
+    vertical: true
+  },
+  {
     id: "anuncio-mercado-libre", folder: "edicion", section: "Videos y comerciales", badge: "Comercial", tag: "Publicidad · Formato vertical",
     title: "Anuncio Mercado Libre",
     short: "Comercial vertical de 18 s con voz: de la búsqueda a la entrega.",
@@ -191,6 +203,30 @@ const PROJECTS = [
     img: "img/ediciones/mercado-libre.jpg",
     video: "video/ediciones/mercado-libre.mp4",
     preview: "video/ediciones/mercado-libre-preview.mp4",
+    vertical: true
+  },
+  {
+    id: "promo-la-carpita-azul", folder: "edicion", section: "Videos y comerciales", badge: "Comercial", tag: "Publicidad · Antes y después",
+    title: "La Carpita Azul: antes y después",
+    short: "Promo vertical de 18 s que pasa del video en crudo al combo ya editado.",
+    desc: "Promo vertical de 18 segundos para La Carpita Azul. Compara el video grabado (antes) con la versión editada (después), con color, efectos de luz, gráficos del combo y una cinta con el precio y los productos.",
+    tools: ["Edición de video", "Motion graphics", "Corrección de color", "Formato 9:16"],
+    points: ["Comparación antes y después en una sola pantalla", "Gráficos animados del combo y su precio", "Efectos de luz y corrección de color sobre la comida", "Cinta animada con los productos del combo", "Formato vertical para redes sociales"],
+    img: "img/ediciones/la-carpita-azul.jpg",
+    video: "video/ediciones/la-carpita-azul.mp4",
+    preview: "video/ediciones/la-carpita-azul-preview.mp4",
+    vertical: true
+  },
+  {
+    id: "reel-subtitulos-animados", folder: "edicion", section: "Videos y comerciales", badge: "Reel", tag: "Reel · Subtítulos animados",
+    title: "Reel con subtítulos animados",
+    short: "Video a cámara de 41 s que pasa de \"sin editar\" a la versión con subtítulos y efectos.",
+    desc: "Video vertical de unos 40 segundos de una persona hablando a cámara. Empieza en crudo, con el aviso de \"sin editar\", y pasa a la versión editada con subtítulos animados que resaltan las palabras clave, íconos, efectos y gráficos de la línea de tiempo.",
+    tools: ["Edición de video", "Subtítulos animados", "Motion graphics", "Formato 9:16"],
+    points: ["Subtítulos sincronizados que resaltan palabras clave", "Transición del video en crudo a la versión editada", "Íconos, efectos y gráficos de línea de tiempo", "Cortes y ritmo pensados para redes sociales"],
+    img: "img/ediciones/ampm-agency.jpg",
+    video: "video/ediciones/ampm-agency.mp4",
+    preview: "video/ediciones/ampm-agency-preview.mp4",
     vertical: true
   },
   {
@@ -209,5 +245,5 @@ const PROJECTS = [
 const FOLDERS = {
   web: { name: "Programación", page: "programacion.html", theme: "theme-web" },
   "3d": { name: "3D & Animación", page: "animacion-3d.html", theme: "theme-3d" },
-  edicion: { name: "Ediciones", page: "ediciones.html", theme: "theme-edicion" }
+  edicion: { name: "Proyectos", page: "index.html#proyectos", theme: "theme-edicion" }
 };

@@ -45,6 +45,13 @@ app.use("/api", (req, res, next) => {
 
 app.use(express.json({ limit: "20kb" }));
 
+/* ---------- Videos e imágenes: lectura pública desde otros sitios ----------
+   Permite, por ejemplo, subirlos a Behance sin tener que descargarlos. Solo lectura (GET). */
+app.use(["/video", "/img"], (req, res, next) => {
+  res.set("Access-Control-Allow-Origin", "*");
+  next();
+});
+
 /* ---------- Página web ---------- */
 app.use(express.static(path.join(__dirname, "public"), { extensions: ["html"] }));
 
